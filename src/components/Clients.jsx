@@ -29,7 +29,10 @@ export default function Clients() {
     { scope: root }
   );
 
-  const list = [...clients, ...clients];
+  // Repeat the names so the marquee is always wider than the screen,
+  // then duplicate that set for a seamless loop.
+  const set = Array.from({ length: Math.ceil(8 / clients.length) }, () => clients).flat();
+  const list = [...set, ...set];
 
   return (
     <section className="clients-band" ref={root}>

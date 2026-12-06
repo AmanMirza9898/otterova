@@ -8,6 +8,7 @@ import Work from "./components/Work.jsx";
 import Process from "./components/Process.jsx";
 import About from "./components/About.jsx";
 import Testimonials from "./components/Testimonials.jsx";
+import { testimonials } from "./data/content.js";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import OtterBuddy from "./components/otter/OtterBuddy.jsx";
@@ -110,7 +111,7 @@ export default function App() {
         <Work />
         <Process />
         <About />
-        <Testimonials />
+        {testimonials.length > 0 && <Testimonials />}
         <Contact />
       </main>
       <Footer />

@@ -26,16 +26,8 @@ export const facts = [
   { value: 2019, suffix: "", label: "Founded", count: false },
 ];
 
-export const clients = [
-  "Nimbus Finance",
-  "Pulse Health",
-  "Lumen AI",
-  "Terra Goods",
-  "Orbit Logistics",
-  "Kavya Learning",
-  "Northwind Retail",
-  "Helix Labs",
-];
+// Real clients only (shown in the "Trusted by" marquee).
+export const clients = ["Arya Veda Academy", "Law Nation"];
 
 export const services = [
   {
@@ -139,26 +131,9 @@ export const stack = [
   { group: "AI", items: ["OpenAI", "Anthropic", "LangChain", "Pinecone"] },
 ];
 
-export const testimonials = [
-  {
-    quote:
-      "They questioned parts of our brief that we had not thought through, and the product is better for it. Weekly demos meant we always knew where things stood.",
-    name: "Rohan Kapoor",
-    role: "CEO, Nimbus Finance",
-  },
-  {
-    quote:
-      "We had tried two agencies before. Otterova was the first team that shipped on the date they gave us, and the app has been stable since launch.",
-    name: "Sara Mendes",
-    role: "Founder, Pulse Health",
-  },
-  {
-    quote:
-      "Clear communication, sensible technical decisions and good documentation at handover. Our in-house team picked it up without any trouble.",
-    name: "Daniel Lee",
-    role: "CTO, Lumen AI",
-  },
-];
+// Add real client reviews here, then put <Testimonials /> back in App.jsx.
+// Format: { quote: "...", name: "Full Name", role: "Title, Company" }
+export const testimonials = [];
 
 export const interests = ["Website", "Mobile app", "Product design", "AI integration", "Other"];
 

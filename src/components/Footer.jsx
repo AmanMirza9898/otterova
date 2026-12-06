@@ -6,11 +6,9 @@ import useOtterLife, { wave } from "./otter/useOtterLife.js";
 import { contact, nav } from "../data/content.js";
 import { gsap, useGSAP, reduceMotion, scrollToTarget } from "../lib/motion.js";
 
+// Only real profiles. Add LinkedIn / X etc. here once they exist.
 const social = [
-  { label: "LinkedIn", href: "https://linkedin.com/company/otterova" },
-  { label: "Instagram", href: "https://instagram.com/otterova" },
-  { label: "X", href: "https://x.com/otterova" },
-  { label: "Dribbble", href: "https://dribbble.com/otterova" },
+  { label: "Instagram", href: "https://www.instagram.com/otterova.com00/" },
 ];
 
 const word = "Otterova";

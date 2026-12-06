@@ -1,0 +1,13 @@
+{
+  "name": "Otterova",
+  "short_name": "Otterova",
+  "description": "Website, mobile app and AI development studio in Gurugram, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf3e9",
+  "theme_color": "#fdf3e9",
+  "icons": [
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
