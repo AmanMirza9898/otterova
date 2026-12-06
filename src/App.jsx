@@ -12,7 +12,7 @@ import { testimonials } from "./data/content.js";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import OtterBuddy from "./components/otter/OtterBuddy.jsx";
-import { gsap, ScrollTrigger, useGSAP, initSmoothScroll } from "./lib/motion.js";
+import { gsap, ScrollTrigger, useGSAP, initSmoothScroll, scrollToTarget } from "./lib/motion.js";
 
 export default function App() {
   const root = useRef(null);
@@ -22,6 +22,10 @@ export default function App() {
     const refresh = () => ScrollTrigger.refresh();
     window.addEventListener("load", refresh);
     document.fonts?.ready.then(refresh);
+    if (location.hash.length > 1) {
+      const hash = location.hash;
+      setTimeout(() => scrollToTarget(hash), 600);
+    }
     return () => {
       window.removeEventListener("load", refresh);
       destroy();

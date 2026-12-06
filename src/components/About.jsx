@@ -1,6 +1,8 @@
 import WaveDivider from "./WaveDivider.jsx";
 import { useRef } from "react";
 import { stack } from "../data/content.js";
+import founderPhoto from "../assets/founder.jpg";
+import coPhoto from "../assets/cofounder.jpg";
 import { gsap, useGSAP } from "../lib/motion.js";
 
 const statement =
@@ -67,6 +69,16 @@ export default function About() {
               Every project comes with a 30-day warranty, and most clients keep us on for
               ongoing improvements and support.
             </p>
+            <a href="/founder/" className="about__founder">
+              <span className="about__founders">
+                <img src={founderPhoto} alt="" width="44" height="44" loading="lazy" />
+                <img src={coPhoto} alt="" width="44" height="44" loading="lazy" />
+              </span>
+              <span>
+                Meet the founders →
+                <small>Aman Mirza &amp; Aryan Mirza</small>
+              </span>
+            </a>
           </div>
 
           <div className="about__stack" data-fade>

@@ -160,6 +160,7 @@ export default function Footer() {
               {nav.map((n) => (
                 <a key={n.href} href={n.href} onClick={(e) => go(e, n.href)}>{n.label}</a>
               ))}
+              <a href="/founder/">Founders</a>
             </div>
             <div>
               <h4>Contact</h4>

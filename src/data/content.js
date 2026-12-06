@@ -138,3 +138,45 @@ export const testimonials = [];
 export const interests = ["Website", "Mobile app", "Product design", "AI integration", "Other"];
 
 export const budgets = ["Under ₹5L", "₹5L – ₹15L", "₹15L – ₹40L", "₹40L+"];
+
+// Founder page (/founder/). Edit the text freely.
+export const founder = {
+  name: "Aman Mirza",
+  role: "Founder, Otterova",
+  location: "Gurugram, India",
+  intro:
+    "I started Otterova to build the kind of studio I would want to hire myself: small, honest about timelines, and obsessed with the details that make software feel effortless.",
+  story: [
+    "Aman Mirza is the founder of Otterova, a software design and development studio based in Gurugram, India. He works with founders and growing businesses to turn rough ideas into websites, mobile apps and AI tools that people actually enjoy using.",
+    "Aman stays hands-on in every project, from the first discovery call to architecture, design reviews and launch day. Clients talk to him directly, not through layers of account managers, which keeps decisions fast and feedback honest.",
+    "Recent work includes a bilingual Italian–English website for Arya Veda Academy, an Ayurveda school in Milan, and Law Nation, an open-access law journal from New Delhi with online paper submission and advanced article search.",
+  ],
+  principles: [
+    {
+      title: "Clarity over jargon",
+      text: "Plain language, fixed quotes and a clear plan. You always know what is being built, why, and when it will be ready.",
+    },
+    {
+      title: "Ship, then improve",
+      text: "Working software early and often. Real feedback from real users beats months of guessing.",
+    },
+    {
+      title: "Built to be handed over",
+      text: "Clean code, sensible technology and proper documentation, so your product never depends on one person.",
+    },
+  ],
+  focus: ["Web development", "Mobile apps", "Product design", "AI integration", "SEO"],
+  quote: "Good software should feel simple to the person using it, even when it is complex underneath.",
+  instagram: "https://www.instagram.com/otterova.com00/",
+};
+
+export const cofounder = {
+  name: "Aryan Mirza",
+  role: "Co-founder, Development",
+  intro: "Aryan leads development at Otterova and writes the code that brings every design to life.",
+  story: [
+    "Aryan Mirza is the co-founder of Otterova. He leads development, turning designs and ideas into fast, reliable websites, mobile apps and AI-powered tools.",
+    "From architecture and clean code to testing, performance and launch, Aryan makes sure every product is built properly, runs smoothly and is ready to grow with the business.",
+  ],
+  focus: ["Frontend", "Backend", "Mobile apps", "AI integration", "Performance"],
+};
