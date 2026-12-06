@@ -19,4 +19,16 @@
       <image:loc>https://www.otterova.com/cofounder-aryan-mirza.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.otterova.com/privacy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.otterova.com/terms/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>

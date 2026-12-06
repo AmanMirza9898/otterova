@@ -6,10 +6,12 @@ export default defineConfig({
   plugins: [react()],
   build: {
     rollupOptions: {
-      // Two pages: home (/) and founder (/founder/)
+      // Pages: home (/), founders, privacy policy, terms
       input: {
         main: resolve(__dirname, "index.html"),
         founder: resolve(__dirname, "founder/index.html"),
+        privacy: resolve(__dirname, "privacy/index.html"),
+        terms: resolve(__dirname, "terms/index.html"),
       },
       output: {
         manualChunks: {

@@ -180,13 +180,13 @@ export default function Footer() {
         </div>
 
         <div className="footer__bottom">
-          <span>© {new Date().getFullYear()} Otterova Technologies Pvt. Ltd.</span>
+          <span>© {new Date().getFullYear()} Otterova Agency</span>
           <span className="footer__finds" aria-live="polite">
             {finds > 0 ? `You found Ottie ${finds}× ` : "Psst… click the otter below"}
           </span>
           <span>
-            <a href="#top">Privacy policy</a>
-            <a href="#top">Terms</a>
+            <a href="/privacy/">Privacy policy</a>
+            <a href="/terms/">Terms</a>
             <a href="#top" onClick={(e) => go(e, "#top")}>Back to top ↑</a>
           </span>
         </div>
