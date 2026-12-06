@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import SectionHeader from "./SectionHeader.jsx";
-// Web-optimised copy of otterova-product-film-HQ.mp4 (same 1080p film, ~18 MB instead of 108 MB).
-// The HQ master stays in src/videos but is not imported, so it is not bundled.
-import filmSrc from "../videos/otterova-product-film.mp4";
+// The full film and poster live in public/video/ so they keep a fixed URL
+// (Google Video search, the /film/ page and the video sitemap all point to it).
+// The HQ master stays in src/videos but is not used, so it is not deployed.
 import previewSrc from "../videos/film-preview.mp4";
-import poster from "../videos/film-poster.jpg";
+
+const filmSrc = "/video/otterova-launch-film.mp4";
+const poster = "/video/otterova-launch-film.jpg";
 import { gsap, useGSAP, reduceMotion } from "../lib/motion.js";
 
 // Launch film: a silent looping teaser that plays the full film (with sound) on click.
@@ -60,6 +62,7 @@ export default function Film() {
       <div className="container">
         <SectionHeader label="The launch film" title="Otterova in 60 seconds">
           <p>Who we are, what we build and how we work, told the short way. Sound on.</p>
+          <p><a href="/film/" className="film__page-link">Open the film page →</a></p>
         </SectionHeader>
 
         <div className={`film-card${playing ? " is-playing" : ""}`} ref={card}>

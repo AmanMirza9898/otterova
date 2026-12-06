@@ -12,6 +12,7 @@ export default defineConfig({
         founder: resolve(__dirname, "founder/index.html"),
         privacy: resolve(__dirname, "privacy/index.html"),
         terms: resolve(__dirname, "terms/index.html"),
+        film: resolve(__dirname, "film/index.html"),
       },
       output: {
         manualChunks: {
