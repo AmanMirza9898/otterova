@@ -1,7 +1,7 @@
 import WaveDivider from "./WaveDivider.jsx";
 import { useRef } from "react";
 import { stack } from "../data/content.js";
-import founderPhoto from "../assets/founder.jpg";
+import founderPhoto from "../assets/founder-avatar.jpg";
 import coPhoto from "../assets/cofounder.jpg";
 import { gsap, useGSAP } from "../lib/motion.js";
 
