@@ -134,6 +134,8 @@ export default function HeroScene() {
       )
       .add(() => kick(q), 0.1)
       .add(() => float3d.current?.jump(), 0)
+      // once he lands, a little wave hello
+      .add(() => float3d.current?.wave(), 1.05)
       // jump the screen story straight to "Deployed"
       .add(() => {
         const tl = loop.current;

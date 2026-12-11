@@ -61,10 +61,7 @@ export default function Hero() {
           className="hero__label"
           onClick={(e) => { e.preventDefault(); scrollToTarget("#contact"); }}
         >
-          <span className="hero__label-tag">
-            <span className="status-dot" aria-hidden="true" />
-            Open
-          </span>
+          <span className="hero__label-tag">Open</span>
           Now booking projects for January 2027
           <span className="hero__label-arrow" aria-hidden="true">→</span>
         </a>
@@ -92,7 +89,7 @@ export default function Hero() {
                 ) : (
                   words
                 )}
-                {!last && <br className="hero__br" />}
+                {li === 1 && <br className="hero__br" />}
               </Fragment>
             );
           })}

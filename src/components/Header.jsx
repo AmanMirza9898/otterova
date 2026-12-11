@@ -121,7 +121,6 @@ export default function Header() {
         </nav>
 
         <a href="#contact" onClick={(e) => go(e, "#contact")} className="btn btn--dark btn--sm header__cta" data-magnetic>
-          <span className="header__cta-dot" aria-hidden="true" />
           <span className="btn__label"><span data-text="Let's talk">Contact us</span></span>
         </a>
 
@@ -148,7 +147,7 @@ export default function Header() {
             Start a project →
           </a>
           <p className="mobile-menu__note" style={{ "--i": nav.length + 1 }}>
-            <span className="status-dot" aria-hidden="true" /> Now booking projects for January 2027
+            Now booking projects for January 2027
           </p>
         </nav>
       </div>
